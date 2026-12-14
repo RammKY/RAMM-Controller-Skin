@@ -1,0 +1,56 @@
+/* RAMM Elite Series 2 — edit skin for Gamepad Viewer
+   Apply this as the Edit CSS URL on top of the built-in Xbox One skin.
+   It intentionally does NOT replace the controller layout or live input elements.
+*/
+
+/* RAMM palette: chrome / red / electric blue / gold */
+.edit .button.pressed,
+.edit .trigger.pressed,
+.edit .bumper.pressed,
+.edit .stick.pressed,
+.edit .face.pressed,
+.edit .meta.pressed,
+.edit .back.pressed,
+.edit .start.pressed {
+  filter:
+    drop-shadow(0 0 2px #ffffff)
+    drop-shadow(0 0 5px #ff3038)
+    drop-shadow(0 0 9px #168cff) !important;
+}
+
+/* Face buttons: metallic edge with RAMM red/blue/gold glow on activation */
+.edit .button {
+  filter: drop-shadow(0 0 2px #d6d6e0);
+}
+.edit .button.pressed {
+  filter:
+    drop-shadow(0 0 2px #ffffff)
+    drop-shadow(0 0 5px #ffc400)
+    drop-shadow(0 0 9px #ff3038) !important;
+}
+
+/* Thumbsticks and D-pad */
+.edit .stick {
+  filter: drop-shadow(0 0 2px #d6d6e0);
+}
+.edit .stick.pressed {
+  filter:
+    drop-shadow(0 0 3px #ffffff)
+    drop-shadow(0 0 8px #168cff) !important;
+}
+.edit .face.pressed {
+  filter:
+    drop-shadow(0 0 3px #ffffff)
+    drop-shadow(0 0 8px #ffc400) !important;
+}
+
+/* Triggers and bumpers */
+.edit .trigger.pressed,
+.edit .bumper.pressed {
+  filter:
+    drop-shadow(0 0 3px #ffffff)
+    drop-shadow(0 0 8px #ff3038)
+    drop-shadow(0 0 12px #168cff) !important;
+}
+
+/* Keep the built-in Xbox One geometry and default controller art intact. */
